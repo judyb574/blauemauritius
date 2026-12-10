@@ -199,6 +199,12 @@ p {
     background-color: #3c96c01f;
 }
 
+/* no focus glow on form fields, just a coloured border */
+.write-to-us .form-control:focus {
+    box-shadow: none;
+    border-color: #3c96c0;
+}
+
 .custom-form-box{
     background-color: white;
     padding: 30px;
