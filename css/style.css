@@ -279,6 +279,26 @@ p {
     font-style: italic;
 }
 
+.quote-section h3 {
+    font-size: clamp(1.2rem, 2.2vw, 1.75rem);
+    line-height: 1.5;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* centred texts: even lines, no single word left over */
+.quote-section h3,
+.four-content-sections p,
+.more-section p,
+.custom-form-box > p {
+    text-wrap: balance;
+}
+
+/* longer card texts: browsers only balance short ones */
+.four-content-sections .card-body.d-flex p {
+    text-wrap: pretty;
+}
+
 .our-excursions-section {
     padding: 30px;
     /* background-color: #3c96c01f; */
@@ -323,6 +343,12 @@ p {
 .write-to-us .form-control:focus {
     box-shadow: none;
     border-color: #3c96c0;
+}
+
+/* labels start where their field starts */
+.write-to-us .form-label {
+    display: block;
+    text-align: left;
 }
 
 .custom-form-box{
