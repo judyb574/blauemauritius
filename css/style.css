@@ -243,6 +243,23 @@ p {
     object-fit: cover;
 }
 
+/* concierge.html: balanced headings, long German words get a proper hyphen */
+.concierge-page h1,
+.concierge-page h2 {
+    text-wrap: balance;
+}
+
+.concierge-page .card-text {
+    hyphens: auto;
+}
+
+/* three narrow columns: room for two heading lines, so all texts start at the same height */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .concierge-page .card-title {
+        min-height: 2.4em;
+    }
+}
+
 /* SECTION ------------------------ OUR FLEET SECTION */
 .our-fleet-section {
     padding: 60px 60px;
@@ -286,6 +303,15 @@ p {
 .more-section {
     padding: 60px 20px;
     background-color: #3c96c01f;
+}
+
+/* SECTION ------------------------ OUR VALUES (about page) */
+.our-values-section {
+    background-color: #3c96c01f;
+}
+
+.value-icon {
+    color: var(--accent-color);
 }
 
 .write-to-us{
