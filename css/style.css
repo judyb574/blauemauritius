@@ -121,6 +121,10 @@ p {
     height: 100vh;
     /* full screen hero */
     overflow: hidden;
+    /* first frame of the video, visible until the video plays */
+    background: #6388bf url('../images/hero_video_poster.webp') center / cover no-repeat;
+    /* keeps the video (z-index -1) above this background */
+    isolation: isolate;
 }
 
 .hero-video {
@@ -135,6 +139,11 @@ p {
     object-fit: cover;
 
     z-index: -1;
+    transition: opacity 0.8s ease;
+}
+
+.hero-video.is-loading {
+    opacity: 0;
 }
 
 .hero-content {
@@ -170,6 +179,14 @@ p {
     height: 40vh;
     max-height: 340px;
     width: auto;
+}
+
+/* smaller logo on phones */
+@media (max-width: 575.98px) {
+    .hero-logo {
+        height: 26vh;
+        max-height: 210px;
+    }
 }
 
 /* SECTION ------------ four-content-sections ------------------------------- */

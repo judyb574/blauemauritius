@@ -38,3 +38,10 @@ document.querySelector('.write-to-us form')?.addEventListener('submit', function
 
     window.open(whatsappUrl, '_blank');
 });
+
+// Home page: show the still picture first, fade the video in once it plays
+const heroVideo = document.querySelector('.hero-video');
+if (heroVideo && (heroVideo.paused || heroVideo.readyState < 3)) {
+    heroVideo.classList.add('is-loading');
+    heroVideo.addEventListener('playing', () => heroVideo.classList.remove('is-loading'), { once: true });
+}
