@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Mystical South | Blaue Mauritius</title>
+    <meta name="description" content="Tour durch den Süden von Mauritius: Trou aux Cerfs, Ganga Talao, Black River Gorges, der Chamarel-Wasserfall und die Siebenfarbige Erde.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -26,43 +27,53 @@
 
     <nav class="navbar navbar-expand-lg bg-white">
         <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Blaue Mauritius</a>
+            <a class="navbar-brand" href="index.html"><img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="about.html">Über uns</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link active" aria-current="page" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Restaurants</a></li>
-                            <li><a class="dropdown-item" href="#">Souvenir Shops</a></li>
-                            <li><a class="dropdown-item" href="#">Activities</a></li>
+                            <li><a class="dropdown-item" href="#">Souvenirläden</a></li>
+                            <li><a class="dropdown-item" href="#">Aktivitäten</a></li>
                         </ul>
                     </li>
                     -->
@@ -71,11 +82,10 @@
         </div>
     </nav>
 
-    <!-- Content source: https://heavenly-holidays.com/colourful-south (translated from German) -->
     <section class="excursion-details">
         <div class="container">
-            <h1 class="text-center pt-5">Land Excursions: Mystical South</h1>
-            <p class="text-center">The South – a journey through the diverse landscapes of Mauritius</p>
+            <h1 class="text-center pt-5">Landausflüge: Mystical South</h1>
+            <p class="text-center">Der Süden – eine Reise durch die vielfältigen Landschaften von Mauritius</p>
         </div>
 
         <div class="container">
@@ -85,21 +95,21 @@
                 <!-- Indicators -->
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                        class="active" aria-current="true" aria-label="Bild 1"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
+                        aria-label="Bild 2"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
+                        aria-label="Bild 3"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
-                        aria-label="Slide 4"></button>
+                        aria-label="Bild 4"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
-                        aria-label="Slide 5"></button>
+                        aria-label="Bild 5"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
-                        aria-label="Slide 6"></button>
+                        aria-label="Bild 6"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
-                        aria-label="Slide 7"></button>
+                        aria-label="Bild 7"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="7"
-                        aria-label="Slide 8"></button>
+                        aria-label="Bild 8"></button>
                 </div>
 
                 <!-- Slides -->
@@ -152,7 +162,7 @@
                     data-bs-slide="prev">
 
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
+                    <span class="visually-hidden">Zurück</span>
 
                 </button>
 
@@ -161,7 +171,7 @@
                     data-bs-slide="next">
 
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
+                    <span class="visually-hidden">Weiter</span>
 
                 </button>
 
@@ -174,7 +184,7 @@
             <!-- Session Information -->
             <div class="text-center mb-4">
                 <h6 class="mb-0">
-                    <b>FULL-DAY EXPERIENCE – INCLUDING TRANSFER, GUIDE, LUNCH AND ENTRANCE FEES</b>
+                    <b>GANZTAGESERLEBNIS – INKLUSIVE TRANSFER, GUIDE, MITTAGESSEN UND EINTRITTSGELDERN</b>
                 </h6>
             </div>
 
@@ -188,19 +198,19 @@
                             <h4 class="card-title mb-4">Mystical South</h4>
 
                             <p>
-                                Begin your journey at Trou aux Cerfs, an extinct volcanic crater offering a breathtaking 360° panoramic view over the island. Drive through the lush forested interior to Ganga Talao, a sacred lake highly revered by the Hindu community.
+                                Beginnen Sie Ihre Reise am Trou aux Cerfs, einem erloschenen Vulkankrater, der einen atemberaubenden 360°-Panoramablick über die Insel bietet. Fahren Sie durch das üppig bewaldete Landesinnere zum Ganga Talao, einem heiligen See, der von der hinduistischen Gemeinschaft hoch verehrt wird.
                             </p>
 
                             <p>
-                                Continue your adventure in the Black River Gorges National Park, where you have lunch at a local restaurant overlooking the stunning coastline. Then visit Chamarel, with the impressive Chamarel Waterfall and the world-famous Seven Coloured Earth, a fascinating geological wonder.
+                                Setzen Sie Ihr Abenteuer im Black-River-Gorges-Nationalpark fort, wo Sie in einem lokalen Restaurant mit Blick auf die traumhafte Küste zu Mittag essen. Besuchen Sie anschließend Chamarel mit dem beeindruckenden Chamarel-Wasserfall und der weltberühmten Siebenfarbigen Erde, einem faszinierenden geologischen Wunder.
                             </p>
 
                             <p>
-                                On your way back, enjoy the impressive views of Le Morne mountain and Île aux Bénitiers – a perfect end to this unforgettable exploration of the diverse landscapes of southern Mauritius.
+                                Genießen Sie auf dem Rückweg den beeindruckenden Blick auf den Berg Le Morne und die Île aux Bénitiers – der perfekte Abschluss dieser unvergesslichen Erkundung der vielfältigen Landschaften im Süden von Mauritius.
                             </p>
 
                             <p class="mb-0">
-                                ⚠ Note: The Chamarel region is known for its lush vegetation and rainy climate. We recommend bringing an umbrella, a raincoat or a light sweater, especially in the winter months.
+                                ⚠ Hinweis: Die Region Chamarel ist für ihre üppige Vegetation und ihr regnerisches Klima bekannt. Wir empfehlen Ihnen, einen Regenschirm, einen Regenmantel oder einen leichten Pullover mitzunehmen, besonders in den Wintermonaten.
                             </p>
 
                         </div>
@@ -217,12 +227,12 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Friendly reminder: don’t forget</h4>
+                            <h4 class="card-title mb-4">Kleine Erinnerung: Bitte nicht vergessen</h4>
 
                             <ul class="mb-0">
-                                <li>Sun protection</li>
-                                <li>Comfortable hiking shoes</li>
-                                <li>Insect repellent</li>
+                                <li>Sonnenschutz</li>
+                                <li>Bequeme Wanderschuhe</li>
+                                <li>Insektenschutzmittel</li>
                             </ul>
 
                         </div>
@@ -235,10 +245,10 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Highlights</h4>
+                            <h4 class="card-title mb-4">Höhepunkte</h4>
 
                             <p class="mb-0">
-                                Discover the most famous pilgrimage sites in Mauritius, including the sacred lake of Ganga Talao (Grand Bassin), then marvel at the unique Seven Coloured Earth of Chamarel, a breathtaking geological wonder of a special kind.
+                                Entdecken Sie die berühmtesten Pilgerstätten auf Mauritius, darunter den heiligen See Ganga Talao (Grand Bassin), und bestaunen Sie anschließend die einzigartige Siebenfarbige Erde von Chamarel, ein atemberaubendes geologisches Wunder der besonderen Art.
                             </p>
 
                         </div>
@@ -251,10 +261,10 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Did you know?</h4>
+                            <h4 class="card-title mb-4">Wussten Sie schon?</h4>
 
                             <p class="mb-0">
-                                Standing an impressive 33 metres tall, the Shiva statue at Ganga Talao is one of the tallest statues of the god Shiva in the world, symbolising spiritual devotion and cultural heritage in Mauritius.
+                                Mit ihrer beeindruckenden Höhe von 33 Metern zählt die Shiva-Statue am Ganga Talao zu den höchsten Statuen des Gottes Shiva weltweit und symbolisiert spirituelle Hingabe und das kulturelle Erbe von Mauritius.
                             </p>
 
                         </div>
@@ -277,14 +287,13 @@
                     <!-- LOGO / ABOUT -->
                     <div class="col-12 col-md-4 text-center text-md-start">
 
-                        <img src="images/new_logo.jpeg" class="img-fluid mb-3" style="max-width: 140px;"
-                            alt="Blaue Mauritius logo">
+                        <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;"
+                            alt="Logo von Blaue Mauritius">
 
                         <h4>Blaue Mauritius</h4>
 
                         <p class="mb-0">
-                            Your German-speaking concierge service in Mauritius,
-                            available 24 hours a day.
+                            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
                         </p>
 
                     </div>
@@ -293,7 +302,7 @@
                     <!-- CONTACT INFORMATION -->
                     <div class="col-12 col-md-5 text-center text-md-start">
 
-                        <h4 class="mb-3">Contact Us</h4>
+                        <h4 class="mb-3">Kontakt</h4>
 
                         <p class="mb-2">
                             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -302,22 +311,22 @@
 
                         <p class="mb-2">
                             <i class="bi bi-telephone-fill me-2"></i>
-                            +230 5761 0230
+                            <a href="tel:+23057610230">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-whatsapp me-2"></i>
-                            +230 5761 0230
+                            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-telephone me-2"></i>
-                            +230 5290 5500
+                            <a href="tel:+23052905500">+230 5290 5500</a>
                         </p>
 
                         <p class="mb-0">
                             <i class="bi bi-envelope-fill me-2"></i>
-                            info@heavenly-holidays.com
+                            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
                         </p>
 
                     </div>
@@ -326,7 +335,7 @@
                     <!-- SOCIAL MEDIA -->
                     <div class="col-12 col-md-3 text-center text-md-start">
 
-                        <h4 class="mb-3">Follow Us</h4>
+                        <h4 class="mb-3">Folgen Sie uns</h4>
 
                         <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank"
                             class="d-block mb-3">
@@ -350,7 +359,7 @@
                 <!-- COPYRIGHT -->
                 <div class="text-center">
                     <p class="mb-0">
-                        &copy; 2026 Blaue Mauritius. All rights reserved.
+                        © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
                     </p>
                 </div>
 

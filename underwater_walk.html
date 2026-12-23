@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Underwater Walk | Blaue Mauritius</title>
+    <meta name="description" content="Spazieren Sie auf Mauritius in 3–4 Metern Tiefe über den Meeresboden einer türkisfarbenen Lagune. Keine Tauchkenntnisse erforderlich.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -26,43 +27,53 @@
 
     <nav class="navbar navbar-expand-lg bg-white">
         <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Blaue Mauritius</a>
+            <a class="navbar-brand" href="index.html"><img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="about.html">Über uns</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link active" aria-current="page" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Restaurants</a></li>
-                            <li><a class="dropdown-item" href="#">Souvenir Shops</a></li>
-                            <li><a class="dropdown-item" href="#">Activities</a></li>
+                            <li><a class="dropdown-item" href="#">Souvenirläden</a></li>
+                            <li><a class="dropdown-item" href="#">Aktivitäten</a></li>
                         </ul>
                     </li>
                     -->
@@ -71,12 +82,11 @@
         </div>
     </nav>
 
-    <!-- Content source: https://heavenly-holidays.com/undersea-walk (translated from German) -->
     <!-- TODO: verify - The old site says both '1-hour experience' and '20-minute guided excursion'. Kept both as written; please confirm. -->
     <section class="excursion-details">
         <div class="container">
-            <h1 class="text-center pt-5">Sea Excursions: Underwater Walk</h1>
-            <p class="text-center">Discover the wonders of the underwater world</p>
+            <h1 class="text-center pt-5">Meeresausflüge: Underwater Walk</h1>
+            <p class="text-center">Entdecken Sie die Wunder der Unterwasserwelt</p>
         </div>
 
         <div class="container">
@@ -86,13 +96,13 @@
                 <!-- Indicators -->
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                        class="active" aria-current="true" aria-label="Bild 1"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
+                        aria-label="Bild 2"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
+                        aria-label="Bild 3"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
-                        aria-label="Slide 4"></button>
+                        aria-label="Bild 4"></button>
                 </div>
 
                 <!-- Slides -->
@@ -125,7 +135,7 @@
                     data-bs-slide="prev">
 
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
+                    <span class="visually-hidden">Zurück</span>
 
                 </button>
 
@@ -134,7 +144,7 @@
                     data-bs-slide="next">
 
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
+                    <span class="visually-hidden">Weiter</span>
 
                 </button>
 
@@ -147,7 +157,7 @@
             <!-- Session Information -->
             <div class="text-center mb-4">
                 <h6 class="mb-0">
-                    <b>1-HOUR EXPERIENCE – INCLUDING EQUIPMENT</b>
+                    <b>1-STÜNDIGES ERLEBNIS – INKLUSIVE AUSRÜSTUNG</b>
                 </h6>
             </div>
 
@@ -161,11 +171,11 @@
                             <h4 class="card-title mb-4">Underwater Walk</h4>
 
                             <p>
-                                Experience the wonders of the underwater world like never before as you walk across the seabed of a crystal-clear turquoise lagoon at a depth of 3–4 metres. This 20-minute guided excursion offers a safe and unforgettable encounter with the underwater world.
+                                Erleben Sie die Wunder der Unterwasserwelt wie nie zuvor, während Sie in 3–4 Metern Tiefe über den Meeresboden einer kristallklaren türkisfarbenen Lagune spazieren. Dieser 20-minütige geführte Ausflug bietet eine sichere und unvergessliche Begegnung mit der Unterwasserwelt.
                             </p>
 
                             <p class="mb-0">
-                                Qualified and experienced staff ensure a smooth and enjoyable experience. No diving skills required – simply step in and discover the magic beneath the waves!
+                                Qualifiziertes und erfahrenes Personal sorgt für ein reibungsloses und angenehmes Erlebnis. Keine Tauchkenntnisse erforderlich – steigen Sie einfach ein und entdecken Sie den Zauber unter den Wellen!
                             </p>
 
                         </div>
@@ -182,13 +192,13 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Friendly reminder: don’t forget</h4>
+                            <h4 class="card-title mb-4">Kleine Erinnerung: Bitte nicht vergessen</h4>
 
                             <ul class="mb-0">
-                                <li>Sun protection gear</li>
-                                <li>Beach towel</li>
-                                <li>Sun cream</li>
-                                <li>Extra clothes</li>
+                                <li>Sonnenschutz</li>
+                                <li>Strandtuch</li>
+                                <li>Sonnencreme</li>
+                                <li>Wechselkleidung</li>
                             </ul>
 
                         </div>
@@ -211,14 +221,13 @@
                     <!-- LOGO / ABOUT -->
                     <div class="col-12 col-md-4 text-center text-md-start">
 
-                        <img src="images/new_logo.jpeg" class="img-fluid mb-3" style="max-width: 140px;"
-                            alt="Blaue Mauritius logo">
+                        <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;"
+                            alt="Logo von Blaue Mauritius">
 
                         <h4>Blaue Mauritius</h4>
 
                         <p class="mb-0">
-                            Your German-speaking concierge service in Mauritius,
-                            available 24 hours a day.
+                            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
                         </p>
 
                     </div>
@@ -227,7 +236,7 @@
                     <!-- CONTACT INFORMATION -->
                     <div class="col-12 col-md-5 text-center text-md-start">
 
-                        <h4 class="mb-3">Contact Us</h4>
+                        <h4 class="mb-3">Kontakt</h4>
 
                         <p class="mb-2">
                             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -236,22 +245,22 @@
 
                         <p class="mb-2">
                             <i class="bi bi-telephone-fill me-2"></i>
-                            +230 5761 0230
+                            <a href="tel:+23057610230">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-whatsapp me-2"></i>
-                            +230 5761 0230
+                            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-telephone me-2"></i>
-                            +230 5290 5500
+                            <a href="tel:+23052905500">+230 5290 5500</a>
                         </p>
 
                         <p class="mb-0">
                             <i class="bi bi-envelope-fill me-2"></i>
-                            info@heavenly-holidays.com
+                            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
                         </p>
 
                     </div>
@@ -260,7 +269,7 @@
                     <!-- SOCIAL MEDIA -->
                     <div class="col-12 col-md-3 text-center text-md-start">
 
-                        <h4 class="mb-3">Follow Us</h4>
+                        <h4 class="mb-3">Folgen Sie uns</h4>
 
                         <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank"
                             class="d-block mb-3">
@@ -284,7 +293,7 @@
                 <!-- COPYRIGHT -->
                 <div class="text-center">
                     <p class="mb-0">
-                        &copy; 2026 Blaue Mauritius. All rights reserved.
+                        © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
                     </p>
                 </div>
 

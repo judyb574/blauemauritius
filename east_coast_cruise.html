@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>East Coast Cruise | Blaue Mauritius</title>
+    <meta name="description" content="Eine ganztägige Kreuzfahrt entlang der Ostküste von Mauritius, vorbei an der geschützten Lagune, Bergen und historischen Stätten.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -26,43 +27,53 @@
 
     <nav class="navbar navbar-expand-lg bg-white">
         <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Blaue Mauritius</a>
+            <a class="navbar-brand" href="index.html"><img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="about.html">Über uns</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link active" aria-current="page" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Restaurants</a></li>
-                            <li><a class="dropdown-item" href="#">Souvenir Shops</a></li>
-                            <li><a class="dropdown-item" href="#">Activities</a></li>
+                            <li><a class="dropdown-item" href="#">Souvenirläden</a></li>
+                            <li><a class="dropdown-item" href="#">Aktivitäten</a></li>
                         </ul>
                     </li>
                     -->
@@ -71,11 +82,10 @@
         </div>
     </nav>
 
-    <!-- Content source: https://heavenly-holidays.com/simply-sailing (translated from German) -->
     <section class="excursion-details">
         <div class="container">
-            <h1 class="text-center pt-5">Sea Excursions: East Coast Cruise</h1>
-            <p class="text-center">A full day of adventure between sky and sea</p>
+            <h1 class="text-center pt-5">Meeresausflüge: East Coast Cruise</h1>
+            <p class="text-center">Ein ganzer Tag voller Abenteuer zwischen Himmel und Meer</p>
         </div>
 
         <div class="container">
@@ -85,9 +95,9 @@
                 <!-- Indicators -->
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                        class="active" aria-current="true" aria-label="Bild 1"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
+                        aria-label="Bild 2"></button>
                 </div>
 
                 <!-- Slides -->
@@ -110,7 +120,7 @@
                     data-bs-slide="prev">
 
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
+                    <span class="visually-hidden">Zurück</span>
 
                 </button>
 
@@ -119,7 +129,7 @@
                     data-bs-slide="next">
 
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
+                    <span class="visually-hidden">Weiter</span>
 
                 </button>
 
@@ -132,7 +142,7 @@
             <!-- Session Information -->
             <div class="text-center mb-4">
                 <h6 class="mb-0">
-                    <b>FULL-DAY EXPERIENCE – INCLUDING TRANSFER, SNACKS, LUNCH, DRINKS, SWIMMING AND SNORKELLING</b>
+                    <b>GANZTAGESERLEBNIS – INKLUSIVE TRANSFER, SNACKS, MITTAGESSEN, GETRÄNKEN, SCHWIMMEN UND SCHNORCHELN</b>
                 </h6>
             </div>
 
@@ -146,11 +156,11 @@
                             <h4 class="card-title mb-4">East Coast Cruise</h4>
 
                             <p>
-                                Set off on a breathtaking cruise along the east coast of Mauritius, where the sheltered lagoon, the shimmering blue-green water and the stunning coastal scenery meet the majestic backdrop of towering mountains.
+                                Begeben Sie sich auf eine atemberaubende Kreuzfahrt entlang der Ostküste von Mauritius, wo die geschützte Lagune, das schimmernde blaugrüne Wasser und die traumhafte Küstenlandschaft auf die majestätische Kulisse hoch aufragender Berge treffen.
                             </p>
 
                             <p class="mb-0">
-                                Feel the warmth of the sun and the refreshing sea breeze as you sail past historic sites – from the landing place of the first Dutch settlers to the legendary naval battle between the French and the English. A journey full of beauty, history and unforgettable memories awaits you!
+                                Spüren Sie die Wärme der Sonne und die erfrischende Meeresbrise, während Sie an historischen Stätten vorbeisegeln – vom Landungsort der ersten niederländischen Siedler bis zum Schauplatz der legendären Seeschlacht zwischen Franzosen und Engländern. Eine Reise voller Schönheit, Geschichte und unvergesslicher Erinnerungen erwartet Sie!
                             </p>
 
                         </div>
@@ -167,12 +177,12 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Friendly reminder: don’t forget</h4>
+                            <h4 class="card-title mb-4">Kleine Erinnerung: Bitte nicht vergessen</h4>
 
                             <ul class="mb-0">
-                                <li>Sun protection gear</li>
-                                <li>Beach towel</li>
-                                <li>Sun cream</li>
+                                <li>Sonnenschutz</li>
+                                <li>Strandtuch</li>
+                                <li>Sonnencreme</li>
                             </ul>
 
                         </div>
@@ -185,14 +195,14 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Highlights</h4>
+                            <h4 class="card-title mb-4">Höhepunkte</h4>
 
                             <p>
-                                Your journey begins as you cast off at Trou d’Eau Douce and glide across crystal-clear water. Treat yourself to a refreshing swim in the sea, then enjoy a delicious lunch on board.
+                                Ihre Reise beginnt, wenn Sie in Trou d’Eau Douce ablegen und über kristallklares Wasser gleiten. Gönnen Sie sich ein erfrischendes Bad im Meer und genießen Sie anschließend ein köstliches Mittagessen an Bord.
                             </p>
 
                             <p class="mb-0">
-                                Relax on the pristine white sandy beaches of the famous Île aux Cerfs – where relaxation and nature come together for the perfect island getaway.
+                                Entspannen Sie an den unberührten weißen Sandstränden der berühmten Île aux Cerfs – wo Erholung und Natur zu einer perfekten Inselauszeit verschmelzen.
                             </p>
 
                         </div>
@@ -215,14 +225,13 @@
                     <!-- LOGO / ABOUT -->
                     <div class="col-12 col-md-4 text-center text-md-start">
 
-                        <img src="images/new_logo.jpeg" class="img-fluid mb-3" style="max-width: 140px;"
-                            alt="Blaue Mauritius logo">
+                        <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;"
+                            alt="Logo von Blaue Mauritius">
 
                         <h4>Blaue Mauritius</h4>
 
                         <p class="mb-0">
-                            Your German-speaking concierge service in Mauritius,
-                            available 24 hours a day.
+                            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
                         </p>
 
                     </div>
@@ -231,7 +240,7 @@
                     <!-- CONTACT INFORMATION -->
                     <div class="col-12 col-md-5 text-center text-md-start">
 
-                        <h4 class="mb-3">Contact Us</h4>
+                        <h4 class="mb-3">Kontakt</h4>
 
                         <p class="mb-2">
                             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -240,22 +249,22 @@
 
                         <p class="mb-2">
                             <i class="bi bi-telephone-fill me-2"></i>
-                            +230 5761 0230
+                            <a href="tel:+23057610230">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-whatsapp me-2"></i>
-                            +230 5761 0230
+                            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-telephone me-2"></i>
-                            +230 5290 5500
+                            <a href="tel:+23052905500">+230 5290 5500</a>
                         </p>
 
                         <p class="mb-0">
                             <i class="bi bi-envelope-fill me-2"></i>
-                            info@heavenly-holidays.com
+                            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
                         </p>
 
                     </div>
@@ -264,7 +273,7 @@
                     <!-- SOCIAL MEDIA -->
                     <div class="col-12 col-md-3 text-center text-md-start">
 
-                        <h4 class="mb-3">Follow Us</h4>
+                        <h4 class="mb-3">Folgen Sie uns</h4>
 
                         <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank"
                             class="d-block mb-3">
@@ -288,7 +297,7 @@
                 <!-- COPYRIGHT -->
                 <div class="text-center">
                     <p class="mb-0">
-                        &copy; 2026 Blaue Mauritius. All rights reserved.
+                        © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
                     </p>
                 </div>
 

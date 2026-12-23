@@ -63,6 +63,58 @@ p {
     /* border-radius: 0 0 20px 20px; */
 }
 
+/* Ausflüge menu: the word opens all excursions, the arrow (or hover on desktop) shows the categories */
+.excursions-menu {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.excursions-menu .dropdown-menu {
+    width: 100%;
+}
+
+.excursions-menu .dropdown-item.active,
+.excursions-menu .dropdown-item:active {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+@media (max-width: 991.98px) {
+    .excursions-menu .dropdown-toggle-split {
+        padding: 8px 20px;
+    }
+}
+
+@media (min-width: 992px) {
+    .excursions-menu .dropdown-toggle-split {
+        padding-left: 0;
+    }
+
+    .excursions-menu .dropdown-menu {
+        top: 100%;
+        margin-top: 0;
+        width: auto;
+    }
+}
+
+@media (min-width: 992px) and (hover: hover) {
+    .excursions-menu:hover .dropdown-menu {
+        display: block;
+    }
+}
+
+.navbar-logo {
+    height: 44px;
+    width: auto;
+}
+
+/* PHONES and narrow windows: keep Bootstrap's wide row spacing inside the page margins (no sideways scroll) */
+@media (max-width: 591.98px), (min-width: 992px) and (max-width: 1007.98px) {
+    .row.g-5 {
+        --bs-gutter-x: 1.5rem;
+    }
+}
+
 /* HERO VIDEO */
 .hero {
     position: relative;
@@ -100,6 +152,25 @@ p {
 }
 
 
+
+.hero-content p {
+    font-family: 'Lato', sans-serif;
+    font-size: clamp(20px, 2.2vw, 30px);
+    font-weight: 700;
+    line-height: 1.4;
+    max-width: 950px;
+    text-wrap: balance;
+    padding: 20px 30px;
+    /* soft shadow only behind the text, the video keeps its full colours */
+    background: radial-gradient(closest-side, rgba(0, 0, 0, 0.4), transparent);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 2px 12px rgba(0, 0, 0, 0.7);
+}
+
+.hero-logo {
+    height: 40vh;
+    max-height: 340px;
+    width: auto;
+}
 
 /* SECTION ------------ four-content-sections ------------------------------- */
 /* ICON CIRCLES FOR 4 MENU THING */
@@ -192,6 +263,12 @@ p {
 .our-excursions-section button{
     width: 100%;
     max-width: 180px;
+}
+
+/* SECTION ------------------------ & MORE SECTION (home page) */
+.more-section {
+    padding: 60px 20px;
+    background-color: #3c96c01f;
 }
 
 .write-to-us{

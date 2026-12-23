@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Us | Blaue Mauritius</title>
+    <title>Über uns | Blaue Mauritius</title>
+    <meta name="description" content="Blaue Mauritius ist ein internationaler Concierge-Service, gegründet 2017, der deutschsprachigen Besuchern Komfort vor und während ihres Aufenthalts bietet.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -29,11 +30,11 @@
         <div class="container-fluid">
 
             <a class="navbar-brand" href="index.html">
-                Blaue Mauritius
+                <img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
 
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -43,38 +44,48 @@
                 <ul class="navbar-nav">
 
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
 
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="about.html">
-                            About Us
+                            Über uns
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
 
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
                     
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
-                    </li>
 
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
 
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
 
                         <ul class="dropdown-menu">
@@ -86,13 +97,13 @@
 
                             <li>
                                 <a class="dropdown-item" href="#">
-                                    Souvenir Shops
+                                    Souvenirläden
                                 </a>
                             </li>
 
                             <li>
                                 <a class="dropdown-item" href="#">
-                                    Activities
+                                    Aktivitäten
                                 </a>
                             </li>
                         </ul>
@@ -112,10 +123,10 @@
 
             <!-- TITLE -->
             <div class="text-center mb-5">
-                <h1 class="p-5">About Us</h1>
+                <h1 class="p-5">Über uns</h1>
 
                 <h3 class="mt-3">
-                    Available 24 hours a day!
+                    24 Stunden am Tag für Sie da!
                 </h3>
             </div>
 
@@ -125,17 +136,7 @@
 
                 <!-- TEXT -->
                 <p>
-                    Available around the clock! The concept of Heavenly Holidays Travel & Tours and Blaue Mauritius
-                    as an international concierge service was launched in 2017 by entrepreneurs and professionals from
-                    the tourism, entertainment, and IT sectors from various countries. Our goal is to offer optimal
-                    service,
-                    especially to German-speaking visitors traveling to Mauritius, Sri Lanka, Malta, and other exclusive
-                    destinations,
-                    and to ensure maximum comfort before and during their stay – whether for vacation or business. Our
-                    concept emphasizes
-                    well-structured information, advice, and support from a team of communication professionals,
-                    utilizing modern
-                    technologies.
+                    Rund um die Uhr erreichbar! Das Konzept von Blaue Mauritius als internationaler Concierge-Service wurde 2017 von Unternehmern und Fachleuten aus der Tourismus-, Unterhaltungs- und IT-Branche aus verschiedenen Ländern ins Leben gerufen. Unser Ziel ist es, insbesondere deutschsprachigen Besuchern, die nach Mauritius, Sri Lanka, Malta und zu anderen exklusiven Reisezielen reisen, optimalen Service zu bieten und vor und während ihres Aufenthalts für höchsten Komfort zu sorgen – ob im Urlaub oder auf Geschäftsreise. Im Mittelpunkt unseres Konzepts stehen gut strukturierte Informationen, Beratung und Unterstützung durch ein Team von Kommunikationsprofis, das moderne Technologien einsetzt.
                 </p>
 
             </div>
@@ -144,9 +145,9 @@
 
 
         <!-- OUR VALUES -->
-        <div class="text-center mt-5 pt-5 our-values-section">
+        <div class="container-fluid text-center mt-5 pt-5 our-values-section">
 
-            <h2>Our Values</h2>
+            <h2>Unsere Werte</h2>
 
             <div class="row g-4 mt-3">
 
@@ -158,7 +159,7 @@
                             <i class="bi bi-trophy-fill fs-1"></i>
                         </div>
 
-                        <h3 class="mb-0">Dedicated</h3>
+                        <h3 class="mb-0">Engagiert</h3>
 
                     </div>
                 </div>
@@ -172,7 +173,7 @@
                             <i class="bi bi-lock-fill fs-1"></i>
                         </div>
 
-                        <h3 class="mb-0">Honest</h3>
+                        <h3 class="mb-0">Ehrlich</h3>
 
                     </div>
                 </div>
@@ -186,14 +187,12 @@
                             <i class="bi bi-lightbulb-fill fs-1"></i>
                         </div>
 
-                        <h3 class="mb-0">Unique</h3>
+                        <h3 class="mb-0">Einzigartig</h3>
 
                     </div>
                 </div>
 
             </div>
-
-        </div>
 
         </div>
 
@@ -211,14 +210,13 @@
                     <!-- LOGO / ABOUT -->
                     <div class="col-12 col-md-4 text-center text-md-start">
 
-                        <img src="images/blauemauritiusbiglogo.webp" class="img-fluid mb-3" style="max-width: 140px;"
-                            alt="Blaue Mauritius logo">
+                        <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;"
+                            alt="Logo von Blaue Mauritius">
 
                         <h4>Blaue Mauritius</h4>
 
                         <p class="mb-0">
-                            Your German-speaking concierge service in Mauritius,
-                            available 24 hours a day.
+                            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
                         </p>
 
                     </div>
@@ -227,7 +225,7 @@
                     <!-- CONTACT INFORMATION -->
                     <div class="col-12 col-md-5 text-center text-md-start">
 
-                        <h4 class="mb-3">Contact Us</h4>
+                        <h4 class="mb-3">Kontakt</h4>
 
                         <p class="mb-2">
                             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -236,22 +234,22 @@
 
                         <p class="mb-2">
                             <i class="bi bi-telephone-fill me-2"></i>
-                            +230 5761 0230
+                            <a href="tel:+23057610230">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-whatsapp me-2"></i>
-                            +230 5761 0230
+                            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-telephone me-2"></i>
-                            +230 5290 5500
+                            <a href="tel:+23052905500">+230 5290 5500</a>
                         </p>
 
                         <p class="mb-0">
                             <i class="bi bi-envelope-fill me-2"></i>
-                            info@heavenly-holidays.com
+                            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
                         </p>
 
                     </div>
@@ -260,7 +258,7 @@
                     <!-- SOCIAL MEDIA -->
                     <div class="col-12 col-md-3 text-center text-md-start">
 
-                        <h4 class="mb-3">Follow Us</h4>
+                        <h4 class="mb-3">Folgen Sie uns</h4>
 
                         <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank"
                             class="d-block mb-3">
@@ -285,15 +283,13 @@
                 <!-- COPYRIGHT -->
                 <div class="text-center">
                     <p class="mb-0">
-                        &copy; 2026 Blaue Mauritius. All rights reserved.
+                        © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
                     </p>
                 </div>
 
             </div>
 
         </footer>
-    </section>
-
     </section>
 
 

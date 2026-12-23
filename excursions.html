@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Excursions | Blaue Mauritius</title>
+    <title>Ausflüge | Blaue Mauritius</title>
+    <meta name="description" content="Entdecken Sie unsere vielfältige Auswahl an Meeres-, Natur- und Landausflügen auf Mauritius sowie individuelle À-la-carte-Erlebnisse.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -29,11 +30,11 @@
         <div class="container-fluid">
 
             <a class="navbar-brand" href="index.html">
-                Blaue Mauritius
+                <img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius
             </a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
 
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -43,38 +44,48 @@
                 <ul class="navbar-nav">
 
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
 
                     <li class="nav-item">
                         <a class="nav-link" aria-current="page" href="about.html">
-                            About Us
+                            Über uns
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
 
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
                     
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
-                    </li>
 
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link active" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item">
-                        <a class="nav-link active" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
 
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
 
                         <ul class="dropdown-menu">
@@ -86,13 +97,13 @@
 
                             <li>
                                 <a class="dropdown-item" href="#">
-                                    Souvenir Shops
+                                    Souvenirläden
                                 </a>
                             </li>
 
                             <li>
                                 <a class="dropdown-item" href="#">
-                                    Activities
+                                    Aktivitäten
                                 </a>
                             </li>
                         </ul>
@@ -112,14 +123,16 @@
 
         <!-- INTRO -->
         <div class="text-center mb-5 pt-5">
-            <h1>Excursions</h1>
+            <h1>Ausflüge</h1>
 
             <p class="mx-auto" style="max-width: 850px;">
-                We place great importance on offering you a diverse selection of
-                land, sea and nature excursions, as well as personalized à la carte
-                experiences, to ensure that you enjoy a truly unforgettable and
-                enriching stay.
+                Wir legen großen Wert darauf, Ihnen eine vielfältige Auswahl an Land-, Meeres- und Naturausflügen sowie individuelle À-la-carte-Erlebnisse zu bieten, damit Sie einen wirklich unvergesslichen und bereichernden Aufenthalt genießen.
             </p>
+            <div class="d-flex justify-content-center flex-wrap gap-2 mt-4">
+                <a href="excursions/sea/" class="btn primary-btn-accent px-4">Meer</a>
+                <a href="excursions/nature/" class="btn primary-btn-accent px-4">Natur</a>
+                <a href="excursions/land/" class="btn primary-btn-accent px-4">Land</a>
+            </div>
         </div>
 
 
@@ -127,14 +140,13 @@
         <div class="excursion-category mb-5" id="sea-excursions" style="scroll-margin-top: 80px;">
 
             <div class="text-center mb-4">
-                <h2>Sea Excursions</h2>
-                <p>Discover the beauty of Mauritius from the ocean.</p>
+                <h2>Meeresausflüge</h2>
+                <p>Entdecken Sie die Schönheit von Mauritius vom Meer aus.</p>
             </div>
 
             <div class="row g-4">
 
                 <!-- Blue Safari -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="blue_safari.html" class="excursion-card">
                         <img src="images/excursions_page/blue_safari/blue_safari_thumbnail.webp"
@@ -145,7 +157,6 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Turquoise Cruises -->
                 <div class="col-12 col-sm-6 col-lg-3">
@@ -160,7 +171,6 @@
                 </div>
 
                 <!-- Deep Sea Fishing -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="deep_sea_fishing.html" class="excursion-card">
                         <img src="images/excursions_page/deep_sea_fishing/deep_sea_fishing_thumbnail.webp"
@@ -171,10 +181,10 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Île aux Deux Cocos -->
                 <!-- TODO: verify - the old site has no page for Île aux Deux Cocos (its card linked to the Island Getaway / Île aux Cocos, Rodrigues page). Link left as # until content exists. -->
+                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="#" class="excursion-card">
                         <img src="images/excursions_page/ile_aux_deux_cocos/ile_aux_deux_cocos_thumbnail.webp"
@@ -185,9 +195,9 @@
                         </div>
                     </a>
                 </div>
+                -->
 
                 <!-- Island Getaway -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="island_getaway.html" class="excursion-card">
                         <img src="images/excursions_page/island_getaway/island_getaway_thumbnail.webp"
@@ -198,10 +208,8 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- East Coast Cruise -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="east_coast_cruise.html" class="excursion-card">
                         <img src="images/excursions_page/east_coast_cruise/east_coast_cruise_thumbnail.webp"
@@ -212,10 +220,8 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Underwater Walk -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="underwater_walk.html" class="excursion-card">
                         <img src="images/excursions_page/underwater_walk/underwater_walk_thumbnail.webp"
@@ -226,10 +232,8 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Kayaking Mauritius -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="kayaking_mauritius.html" class="excursion-card">
                         <img src="images/excursions_page/kayaking_mauritius/kayaking_mauritius_thumbnail.webp"
@@ -240,9 +244,9 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Île aux Cerfs -->
+                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="ile_aux_cerfs.html" class="excursion-card">
                         <img src="images/excursions_page/placeholder.svg"
@@ -253,6 +257,7 @@
                         </div>
                     </a>
                 </div>
+                -->
 
                 <!-- Dolphin & Île aux Bénitiers -->
                 <div class="col-12 col-sm-6 col-lg-3">
@@ -267,6 +272,7 @@
                 </div>
 
                 <!-- 5 Islands -->
+                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="five_islands.html" class="excursion-card">
                         <img src="images/excursions_page/placeholder.svg"
@@ -277,6 +283,7 @@
                         </div>
                     </a>
                 </div>
+                -->
 
             </div>
         </div>
@@ -286,8 +293,8 @@
         <div class="excursion-category mb-5" id="nature-excursions" style="scroll-margin-top: 80px;">
 
             <div class="text-center mb-4">
-                <h2>Nature Excursions</h2>
-                <p>Experience the natural beauty and wildlife of Mauritius.</p>
+                <h2>Naturausflüge</h2>
+                <p>Erleben Sie die Naturschönheit und Tierwelt von Mauritius.</p>
             </div>
 
             <div class="row g-4">
@@ -305,7 +312,6 @@
                 </div>
 
                 <!-- Bel Ombre Nature Reserve -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="bel_ombre_nature_reserve.html" class="excursion-card">
                         <img src="images/excursions_page/bel_ombre_nature_reserve/bel_ombre_nature_reserve_thumbnail.webp"
@@ -316,13 +322,12 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Black River Gorges -->
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="black_river_gorges.html" class="excursion-card">
                         <img src="images/excursions_page/black_river_gorges/black_river_gorges_thumbnail.webp"
-                             alt="Hiking in the Black River Gorges"
+                             alt="Wandern in den Black River Gorges"
                              class="img-fluid">
                         <div class="excursion-overlay">
                             <h3>Black River Gorges</h3>
@@ -334,7 +339,7 @@
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="tamarind_falls.html" class="excursion-card">
                         <img src="images/excursions_page/tamarind_falls/tamarind_falls_thumbnail.webp"
-                             alt="Hiking to the Tamarind Falls"
+                             alt="Wanderung zu den Tamarind-Wasserfällen"
                              class="img-fluid">
                         <div class="excursion-overlay">
                             <h3>Tamarind Falls</h3>
@@ -343,7 +348,6 @@
                 </div>
 
                 <!-- Embrace Nature -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="embrace_nature.html" class="excursion-card">
                         <img src="images/excursions_page/embrace_nature/embrace_nature_thumbnail.webp"
@@ -354,7 +358,6 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Casela -->
                 <div class="col-12 col-sm-6 col-lg-3">
@@ -414,8 +417,8 @@
         <div class="excursion-category" id="land-excursions" style="scroll-margin-top: 80px;">
 
             <div class="text-center mb-4">
-                <h2>Land Excursions</h2>
-                <p>Explore the culture, landscapes and hidden gems of Mauritius.</p>
+                <h2>Landausflüge</h2>
+                <p>Entdecken Sie die Kultur, die Landschaften und die verborgenen Schätze von Mauritius.</p>
             </div>
 
             <div class="row g-4">
@@ -435,7 +438,6 @@
                 -->
 
                 <!-- Southeastern Discovery -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="southeastern_discovery.html" class="excursion-card">
                         <img src="images/excursions_page/southeastern_discovery/southeastern_discovery_thumbnail.webp"
@@ -446,10 +448,8 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- East Coast -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="east_coast_discovery.html" class="excursion-card">
                         <img src="images/excursions_page/east_coast_discovery/east_coast_discovery_thumbnail.webp"
@@ -460,7 +460,6 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Le Morne -->
                 <!--
@@ -477,7 +476,6 @@
                 -->
 
                 <!-- Golf -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="golf_experience.html" class="excursion-card">
                         <img src="images/excursions_page/golf_experience/golf_experience_thumbnail.webp"
@@ -488,10 +486,8 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Mahebourg -->
-                <!--
                 <div class="col-12 col-sm-6 col-lg-3">
                     <a href="mahebourg_tour.html" class="excursion-card">
                         <img src="images/excursions_page/mahebourg_tour/mahebourg_tour_thumbnail.webp"
@@ -502,7 +498,6 @@
                         </div>
                     </a>
                 </div>
-                -->
 
                 <!-- Mystical South -->
                 <div class="col-12 col-sm-6 col-lg-3">
@@ -558,16 +553,15 @@
         <!-- LOGO / ABOUT -->
         <div class="col-12 col-md-4 text-center text-md-start">
 
-          <img src="images/new_logo.jpeg"
+          <img src="images/blaue_mauritius_logo.webp"
                class="img-fluid mb-3"
                style="max-width: 140px;"
-               alt="Blaue Mauritius logo">
+               alt="Logo von Blaue Mauritius">
 
           <h4>Blaue Mauritius</h4>
 
           <p class="mb-0">
-            Your German-speaking concierge service in Mauritius,
-            available 24 hours a day.
+            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
           </p>
 
         </div>
@@ -576,7 +570,7 @@
         <!-- CONTACT INFORMATION -->
         <div class="col-12 col-md-5 text-center text-md-start">
 
-          <h4 class="mb-3">Contact Us</h4>
+          <h4 class="mb-3">Kontakt</h4>
 
           <p class="mb-2">
             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -585,22 +579,22 @@
 
           <p class="mb-2">
             <i class="bi bi-telephone-fill me-2"></i>
-            +230 5761 0230
+            <a href="tel:+23057610230">+230 5761 0230</a>
           </p>
 
           <p class="mb-2">
             <i class="bi bi-whatsapp me-2"></i>
-            +230 5761 0230
+            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
           </p>
 
           <p class="mb-2">
             <i class="bi bi-telephone me-2"></i>
-            +230 5290 5500
+            <a href="tel:+23052905500">+230 5290 5500</a>
           </p>
 
           <p class="mb-0">
             <i class="bi bi-envelope-fill me-2"></i>
-            info@heavenly-holidays.com
+            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
           </p>
 
         </div>
@@ -609,7 +603,7 @@
         <!-- SOCIAL MEDIA -->
         <div class="col-12 col-md-3 text-center text-md-start">
 
-          <h4 class="mb-3">Follow Us</h4>
+          <h4 class="mb-3">Folgen Sie uns</h4>
 
           <a href="https://www.facebook.com/profile.php?id=61578277557135"
              target="_blank"
@@ -637,7 +631,7 @@
       <!-- COPYRIGHT -->
       <div class="text-center">
         <p class="mb-0">
-          &copy; 2026 Blaue Mauritius. All rights reserved.
+          © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
         </p>
       </div>
 
@@ -645,8 +639,6 @@
 
   </footer>
 </section>
-
-    </section>
 
 
     <!-- Bootstrap JavaScript -->

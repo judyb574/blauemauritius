@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Enchanting North | Blaue Mauritius</title>
+    <meta name="description" content="Entdecken Sie das kulturelle Erbe im Norden von Mauritius, von der Kirche mit dem roten Dach in Cap Malheureux bis zum Zuckermuseum.">
 
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -26,43 +27,53 @@
 
     <nav class="navbar navbar-expand-lg bg-white">
         <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Blaue Mauritius</a>
+            <a class="navbar-brand" href="index.html"><img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
                 <ul class="navbar-nav">
                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
+                        <a class="nav-link" href="index.html">Startseite</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
+                        <a class="nav-link" href="about.html">Über uns</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="concierge.html">Concierge Service</a>
+                        <a class="nav-link" href="concierge.html">Concierge-Service</a>
                     </li>
                     <!--
                     <li class="nav-item">
-                        <a class="nav-link" href="fleet.html">Our Fleet</a>
+                        <a class="nav-link" href="fleet.html">Unsere Flotte</a>
                     </li>
                     -->
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    <li class="nav-item dropdown excursions-menu">
+                        <a class="nav-link active" aria-current="page" href="excursions.html">Ausflüge</a>
+                        <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                            <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                            <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                            <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+                        </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="excursions.html">Excursions</a>
+                        <a class="nav-link" href="team.html">Team</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Kontakt</a>
                     </li>
                     <!--
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                             aria-expanded="false">
-                            Our Recommendations
+                            Unsere Empfehlungen
                         </a>
                         <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Restaurants</a></li>
-                            <li><a class="dropdown-item" href="#">Souvenir Shops</a></li>
-                            <li><a class="dropdown-item" href="#">Activities</a></li>
+                            <li><a class="dropdown-item" href="#">Souvenirläden</a></li>
+                            <li><a class="dropdown-item" href="#">Aktivitäten</a></li>
                         </ul>
                     </li>
                     -->
@@ -71,11 +82,10 @@
         </div>
     </nav>
 
-    <!-- Content source: https://heavenly-holidays.com/exotic-north (translated from German) -->
     <section class="excursion-details">
         <div class="container">
-            <h1 class="text-center pt-5">Land Excursions: Enchanting North</h1>
-            <p class="text-center">The North – a glimpse into the rich cultural heritage of Mauritius</p>
+            <h1 class="text-center pt-5">Landausflüge: Enchanting North</h1>
+            <p class="text-center">Der Norden – ein Einblick in das reiche kulturelle Erbe von Mauritius</p>
         </div>
 
         <div class="container">
@@ -85,21 +95,21 @@
                 <!-- Indicators -->
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
-                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                        class="active" aria-current="true" aria-label="Bild 1"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
+                        aria-label="Bild 2"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
+                        aria-label="Bild 3"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
-                        aria-label="Slide 4"></button>
+                        aria-label="Bild 4"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
-                        aria-label="Slide 5"></button>
+                        aria-label="Bild 5"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
-                        aria-label="Slide 6"></button>
+                        aria-label="Bild 6"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6"
-                        aria-label="Slide 7"></button>
+                        aria-label="Bild 7"></button>
                     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="7"
-                        aria-label="Slide 8"></button>
+                        aria-label="Bild 8"></button>
                 </div>
 
                 <!-- Slides -->
@@ -152,7 +162,7 @@
                     data-bs-slide="prev">
 
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Previous</span>
+                    <span class="visually-hidden">Zurück</span>
 
                 </button>
 
@@ -161,7 +171,7 @@
                     data-bs-slide="next">
 
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                    <span class="visually-hidden">Next</span>
+                    <span class="visually-hidden">Weiter</span>
 
                 </button>
 
@@ -174,7 +184,7 @@
             <!-- Session Information -->
             <div class="text-center mb-4">
                 <h6 class="mb-0">
-                    <b>FULL-DAY EXPERIENCE – INCLUDING TRANSFER, GUIDE, LUNCH AND ENTRANCE FEES</b>
+                    <b>GANZTAGESERLEBNIS – INKLUSIVE TRANSFER, GUIDE, MITTAGESSEN UND EINTRITTSGELDERN</b>
                 </h6>
             </div>
 
@@ -188,15 +198,15 @@
                             <h4 class="card-title mb-4">Enchanting North</h4>
 
                             <p>
-                                Set off on a journey through the rich cultural heritage of northern Mauritius. Begin with a visit to Cap Malheureux, a charming village known for its red-roofed church, offering a breathtaking view of Gunner’s Quoin and the northern islands. A scenic drive through Grand Bay leads to the Pamplemousses Botanical Garden, with an impressive collection of exotic plants and giant water lilies.
+                                Begeben Sie sich auf eine Reise durch das reiche kulturelle Erbe des Nordens von Mauritius. Den Auftakt bildet ein Besuch in Cap Malheureux, einem charmanten Dorf, das für seine Kirche mit dem roten Dach bekannt ist und einen atemberaubenden Blick auf Gunner’s Quoin und die nördlichen Inseln bietet. Eine malerische Fahrt durch Grand Bay führt zum Botanischen Garten von Pamplemousses mit einer beeindruckenden Sammlung exotischer Pflanzen und riesiger Seerosen.
                             </p>
 
                             <p>
-                                Enjoy a traditional Mauritian lunch at “Sugar World”, an authentic sugar factory converted into a museum, where you learn about the history of sugar cane cultivation on the island.
+                                Genießen Sie ein traditionelles mauritisches Mittagessen in der „Sugar World“, einer authentischen, zum Museum umgebauten Zuckerfabrik, in der Sie mehr über die Geschichte des Zuckerrohranbaus auf der Insel erfahren.
                             </p>
 
                             <p class="mb-0">
-                                The journey continues to the Blue Penny Museum, with the world-famous postage stamps of 1847, before ending at the Port Louis market, where you experience the vibrant colours, scents and energy of Mauritian life.
+                                Die Reise führt weiter zum Blue Penny Museum mit den weltberühmten Briefmarken von 1847 und endet auf dem Markt von Port Louis, wo Sie die lebendigen Farben, Düfte und die Energie des mauritischen Lebens erleben.
                             </p>
 
                         </div>
@@ -213,12 +223,12 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Friendly reminder: don’t forget</h4>
+                            <h4 class="card-title mb-4">Kleine Erinnerung: Bitte nicht vergessen</h4>
 
                             <ul class="mb-0">
-                                <li>Sun protection</li>
-                                <li>Comfortable hiking shoes</li>
-                                <li>Insect repellent</li>
+                                <li>Sonnenschutz</li>
+                                <li>Bequeme Wanderschuhe</li>
+                                <li>Insektenschutzmittel</li>
                             </ul>
 
                         </div>
@@ -231,10 +241,10 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Highlights</h4>
+                            <h4 class="card-title mb-4">Höhepunkte</h4>
 
                             <p class="mb-0">
-                                The Samadhi, located in the Pamplemousses Botanical Garden, is the resting place of Sir Seewoosagur Ramgoolam, the Father of the Nation. This sacred site pays tribute to his lasting legacy and his services to Mauritius.
+                                Das Samadhi im Botanischen Garten von Pamplemousses ist die Ruhestätte von Sir Seewoosagur Ramgoolam, dem Vater der Nation. Dieser heilige Ort würdigt sein bleibendes Vermächtnis und seine Verdienste um Mauritius.
                             </p>
 
                         </div>
@@ -247,10 +257,10 @@
 
                         <div class="card-body p-4">
 
-                            <h4 class="card-title mb-4">Did you know?</h4>
+                            <h4 class="card-title mb-4">Wussten Sie schon?</h4>
 
                             <p class="mb-0">
-                                Sugar cane plays a crucial role in sustainability and environmental protection. It serves as a primary source of renewable energy while also acting as a carbon sink. Its high capacity to absorb CO₂ and release oxygen contributes significantly to reducing the carbon footprint and to a greener future.
+                                Zuckerrohr spielt eine entscheidende Rolle für Nachhaltigkeit und Umweltschutz. Es dient als wichtige Quelle erneuerbarer Energie und wirkt zugleich als Kohlenstoffsenke. Seine hohe Fähigkeit, CO₂ aufzunehmen und Sauerstoff abzugeben, trägt wesentlich zur Verringerung des CO₂-Fußabdrucks und zu einer grüneren Zukunft bei.
                             </p>
 
                         </div>
@@ -273,14 +283,13 @@
                     <!-- LOGO / ABOUT -->
                     <div class="col-12 col-md-4 text-center text-md-start">
 
-                        <img src="images/new_logo.jpeg" class="img-fluid mb-3" style="max-width: 140px;"
-                            alt="Blaue Mauritius logo">
+                        <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;"
+                            alt="Logo von Blaue Mauritius">
 
                         <h4>Blaue Mauritius</h4>
 
                         <p class="mb-0">
-                            Your German-speaking concierge service in Mauritius,
-                            available 24 hours a day.
+                            Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
                         </p>
 
                     </div>
@@ -289,7 +298,7 @@
                     <!-- CONTACT INFORMATION -->
                     <div class="col-12 col-md-5 text-center text-md-start">
 
-                        <h4 class="mb-3">Contact Us</h4>
+                        <h4 class="mb-3">Kontakt</h4>
 
                         <p class="mb-2">
                             <i class="bi bi-geo-alt-fill me-2"></i>
@@ -298,22 +307,22 @@
 
                         <p class="mb-2">
                             <i class="bi bi-telephone-fill me-2"></i>
-                            +230 5761 0230
+                            <a href="tel:+23057610230">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-whatsapp me-2"></i>
-                            +230 5761 0230
+                            <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
                         </p>
 
                         <p class="mb-2">
                             <i class="bi bi-telephone me-2"></i>
-                            +230 5290 5500
+                            <a href="tel:+23052905500">+230 5290 5500</a>
                         </p>
 
                         <p class="mb-0">
                             <i class="bi bi-envelope-fill me-2"></i>
-                            info@heavenly-holidays.com
+                            <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
                         </p>
 
                     </div>
@@ -322,7 +331,7 @@
                     <!-- SOCIAL MEDIA -->
                     <div class="col-12 col-md-3 text-center text-md-start">
 
-                        <h4 class="mb-3">Follow Us</h4>
+                        <h4 class="mb-3">Folgen Sie uns</h4>
 
                         <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank"
                             class="d-block mb-3">
@@ -346,7 +355,7 @@
                 <!-- COPYRIGHT -->
                 <div class="text-center">
                     <p class="mb-0">
-                        &copy; 2026 Blaue Mauritius. All rights reserved.
+                        © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
                     </p>
                 </div>
 

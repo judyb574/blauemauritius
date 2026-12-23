@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Blaue Mauritius</title>
+  <meta name="description" content="Blaue Mauritius – Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag vor Ort. Maßgeschneiderte Meeres-, Natur- und Landausflüge.">
 
   <!-- Bootstrap CSS -->
   <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -26,42 +27,52 @@
 
   <nav class="navbar navbar-expand-lg bg-white">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">Blaue Mauritius</a>
+      <a class="navbar-brand" href="#"><img src="images/blaue_mauritius_logo.webp" class="navbar-logo me-2" alt="">Blaue Mauritius</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Navigation umschalten">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
         <ul class="navbar-nav">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" aria-current="page" href="#">Startseite</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="about.html">About Us</a>
+            <a class="nav-link" href="about.html">Über uns</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="concierge.html">Concierge Service</a>
+            <a class="nav-link" href="concierge.html">Concierge-Service</a>
           </li>
           <!--
           <li class="nav-item">
-            <a class="nav-link" href="fleet.html">Our Fleet</a>
+            <a class="nav-link" href="fleet.html">Unsere Flotte</a>
           </li>
           -->
-          <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact Us</a>
+          <li class="nav-item dropdown excursions-menu">
+              <a class="nav-link" href="excursions.html">Ausflüge</a>
+              <button type="button" class="nav-link dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Ausflugskategorien anzeigen"></button>
+              <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="excursions.html">Alle Ausflüge</a></li>
+                  <li><a class="dropdown-item" href="excursions/sea/">Meer</a></li>
+                  <li><a class="dropdown-item" href="excursions/nature/">Natur</a></li>
+                  <li><a class="dropdown-item" href="excursions/land/">Land</a></li>
+              </ul>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="excursions.html">Excursions</a>
+            <a class="nav-link" href="team.html">Team</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Kontakt</a>
           </li>
           <!--
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Our Recommendations
+              Unsere Empfehlungen
             </a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#">Restaurants</a></li>
-              <li><a class="dropdown-item" href="#">Souvenir Shops</a></li>
-              <li><a class="dropdown-item" href="#">Activities</a></li>
+              <li><a class="dropdown-item" href="#">Souvenirläden</a></li>
+              <li><a class="dropdown-item" href="#">Aktivitäten</a></li>
             </ul>
           </li>
           -->
@@ -72,30 +83,30 @@
   <!-- HERO VIDEO -->
   <section class="hero">
     <video autoplay muted loop playsinline class="object-fit-cover hero-video">
-      <source src="videos/hero_video.mp4" type="video/mp4">
+      <source src="videos/hero_video_new.mp4" type="video/mp4">
     </video>
     <div class="hero-content container text-shadow-sm">
-      <h1>Creating unforgettable holiday experiences</h1>
-      <p>Blaue Mauritius is the concierge service division of Heavenly Holidays Travel & Tours, an established tour
-        operator offering inbound services à la carte and primarily targeting German-speaking guests.</p>
+      <img src="images/blaue_mauritius_logo.webp" class="hero-logo mb-4" alt="Logo von Blaue Mauritius">
+      <!-- <h1>Wir schaffen unvergessliche Urlaubserlebnisse</h1> -->
+      <p>Erleben Sie Mauritius unbeschwert als deutschsprachiger Reisender. Entspannt, smart, persönlich mit Blaue Mauritius, Ihrem Concierge-Service vor Ort.</p>
     </div>
   </section>
 
   <!-- FOUR CONTENT SECTIONS QUICK MENU -->
   <section class="four-content-sections">
     <div class="container text-center ">
-      <div class="row g-4">
+      <div class="row g-4 justify-content-center">
         <!-- CONCIERGE SERVICE -->
         <div class="col-12 col-md-6 col-lg-4">
           <div class="card h-100 shadow-sm ">
             <div class="card-body d-flex flex-column">
               <div class="icon-circle">
-                <img src="images/concierge_service_icon.webp" alt="icon" class="round">
+                <img src="images/concierge_service_icon.webp" alt="Symbol" class="round">
               </div>
-              <h3>Concierge Service</h3>
-              <p>Your German-speaking concierge service is available on-site 24 hours a day!</p>
+              <h3>Concierge-Service</h3>
+              <p>Ihr deutschsprachiger Concierge-Service ist 24 Stunden am Tag vor Ort für Sie da!</p>
               <a href="#concierge-service" class="mt-auto align-self-center">
-                <button type=button class="btn primary-btn-accent mt-auto align-self-center">Read more</button>
+                <button type=button class="btn primary-btn-accent mt-auto align-self-center">Mehr erfahren</button>
               </a>
             </div>
           </div>
@@ -107,13 +118,12 @@
           <div class="card h-100 shadow-sm">
             <div class="card-body d-flex flex-column">
               <div class="icon-circle">
-                <img src="images/our_fleet_icon.webp" alt="icon" class="round">
+                <img src="images/our_fleet_icon.webp" alt="Symbol" class="round">
               </div>
-              <h3>Our Fleet</h3>
-              <p>All our vehicles are air-conditioned, smoke-free and equipped with modern amenities, including GPS and
-                audio systems for your comfort and convenience.</p>
+              <h3>Unsere Flotte</h3>
+              <p>Alle unsere Fahrzeuge sind klimatisiert, rauchfrei und mit modernen Annehmlichkeiten wie GPS und Audiosystem ausgestattet – für Ihren Komfort.</p>
               <a href="#our-fleet">
-                <button type=button class="btn primary-btn-accent mt-auto align-self-center">Read more</button>
+                <button type=button class="btn primary-btn-accent mt-auto align-self-center">Mehr erfahren</button>
               </a>
             </div>
           </div>
@@ -125,33 +135,19 @@
           <div class="card h-100 shadow-sm">
             <div class="card-body d-flex flex-column">
               <div class="icon-circle">
-                <img src="images/our_excursions.webp" alt="icon" class="round">
+                <img src="images/our_excursions.webp" alt="Symbol" class="round">
               </div>
-              <h3>Our Excursions</h3>
-              <p>Our excursion program offers a diverse selection of tailor-made tours and activities, carefully
-                designed to combine adventure with a focus on sustainable ecotourism.</p>
+              <h3>Unsere Ausflüge</h3>
+              <p>Unser Ausflugsprogramm bietet eine vielfältige Auswahl an maßgeschneiderten Touren und Aktivitäten, die sorgfältig darauf abgestimmt sind, Abenteuer mit nachhaltigem Ökotourismus zu verbinden.</p>
               <div class="d-grid gap-2 mt-auto align-self-center" style="grid-auto-flow: column; grid-auto-columns: 1fr;">
-                <a href="excursions.html#sea-excursions" class="btn primary-btn-accent">Sea</a>
-                <a href="excursions.html#nature-excursions" class="btn primary-btn-accent">Nature</a>
-                <a href="excursions.html#land-excursions" class="btn primary-btn-accent">Land</a>
+                <a href="excursions/sea/" class="btn primary-btn-accent">Meer</a>
+                <a href="excursions/nature/" class="btn primary-btn-accent">Natur</a>
+                <a href="excursions/land/" class="btn primary-btn-accent">Land</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- AND MORE -->
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card h-100 shadow-sm">
-            <div class="card-body d-flex flex-column">
-              <div class="icon-circle">
-                <img src="images/and_more_icon.webp" alt="icon" class="round">
-              </div>
-              <h3>& More</h3>
-              <p>Discover the island à la carte.</p>
-              <a href="#and-more" class="btn primary-btn-accent mt-auto align-self-center">Read more</a>
-            </div>
-          </div>
-        </div>
 
       </div>
     </div>
@@ -164,19 +160,17 @@
           <img src="images/concierge_service_image.webp" class="img-fluid object-fit-cover rounded">
         </div>
         <div class="col-12 col-lg-4 d-flex flex-column">
-          <h1>Concierge Service</h1>
-          <h3>Arrival and departure</h3>
-          <p>We offer a personal welcome service upon your arrival and professional support on your departure day, to
-            ensure a smooth travel experience.</p>
-          <p>With our concept, we focus on providing better structured information, guidance, support, care and advice
-            through a team of communication professionals and with the help of technological means.</p>
-          <h3>During your stay</h3>
-          <p>Our aim is to provide better service, especially for German-speaking guests wishing to visit Mauritius, and
-            to ensure they feel completely carefree and comfortable before, during, and after their holiday or business
-            trip. We take care of your needs so you can relax and fully enjoy your trip.</p>
+          <h1>Concierge-Service</h1>
+          <h3>An- und Abreise</h3>
+          <p>Auf Wunsch bieten wir Ihnen einen persönlichen Empfang bei Ihrer Ankunft sowie professionelle Unterstützung am Tag Ihrer Abreise, damit Ihre Reise reibungslos verläuft.</p>
+          <p>Mit unserem Konzept legen wir den Schwerpunkt auf besser strukturierte Informationen, Orientierung, Unterstützung, Betreuung und Beratung durch ein Team von Kommunikationsprofis und mithilfe technischer Mittel.</p>
+          <h3>Während Ihres Aufenthalts</h3>
+          <p>Unser Ziel ist es, insbesondere deutschsprachigen Gästen, die Mauritius besuchen möchten, einen besseren Service zu bieten und dafür zu sorgen, dass sie sich vor, während und nach ihrer Urlaubs- oder Geschäftsreise rundum unbeschwert und wohl fühlen. Wir kümmern uns um Ihre Bedürfnisse, damit Sie sich entspannen und Ihre Reise in vollen Zügen genießen können.</p>
+          <!--
           <a href="concierge.html">
-            <button type=button class="btn primary-btn-accent align-self-center">Learn more</button>
+            <button type=button class="btn primary-btn-accent align-self-center">Mehr erfahren</button>
           </a>
+          -->
         </div>
       </div>
     </div>
@@ -188,11 +182,9 @@
     <div class="container text-center">
       <div class="row align-items-stretch gy-4">
         <div class="col-12 col-lg-4 d-flex flex-column order-2 order-lg-1 justify-content-center">
-          <h1>Our Fleet</h1>
-          <p>We are proud to operate a fleet of over 10 vehicles, thus ensuring reliable and comfortable transport for
-            all
-            our guests.</p>
-          <a href="fleet.html"><button type=button class="btn primary-btn-accent align-self-center">View Fleet</button>
+          <h1>Unsere Flotte</h1>
+          <p>Wir sind stolz auf unsere Flotte von über 10 Fahrzeugen, mit der wir allen unseren Gästen einen zuverlässigen und komfortablen Transport bieten.</p>
+          <a href="fleet.html"><button type=button class="btn primary-btn-accent align-self-center">Flotte ansehen</button>
           </a>
         </div>
         <div
@@ -210,10 +202,7 @@
     <div class="overlay">
       <div class="container text-center">
         <h3>
-          "Heavenly Holidays made our vacation unforgettable. From the personal welcome upon arrival to the seamless
-          excursions, every detail was taken care of. The team distinguished themselves through excellent service and
-          top quality, making us feel valued at every turn. We are already looking forward to our next vacation with
-          them."
+          „Blaue Mauritius hat unseren Urlaub unvergesslich gemacht. Vom persönlichen Empfang bei der Ankunft bis zu den reibungslosen Ausflügen wurde an jedes Detail gedacht. Das Team zeichnete sich durch hervorragenden Service und höchste Qualität aus und gab uns jederzeit das Gefühl, geschätzt zu werden. Wir freuen uns schon jetzt auf unseren nächsten Urlaub mit Blaue Mauritius.“
         </h3>
       </div>
     </div>
@@ -221,49 +210,67 @@
 
   <!-- OUR EXCURSIONS SECTION -->
   <section class="our-excursions-section" id="our-excursions">
-    <h1 class="text-center">Our Excursions</h1>
+    <h1 class="text-center">Unsere Ausflüge</h1>
     <div class="row text-center g-4">
       <div class="col-12 col-md-4 position-relative">
 
-        <img src="images/sea_excursions_image.jpg" class="rounded w-100">
-        <a href="excursions.html">
+        <img src="images/sea_excursions_image_small.jpg" class="rounded w-100">
+        <a href="excursions/sea/">
           <button class="btn primary-btn-accent position-absolute position-absolute top-50 start-50 translate-middle">
-            Sea Excursions</button>
+            Meeresausflüge</button>
         </a>
       </div>
       <div class="col-12 col-md-4 position-relative">
-        <a href="excursions.html">
-          <button class="btn primary-btn-accent position-absolute position-absolute top-50 start-50 translate-middle"
-            href="excursions.html">Nature Excursions</button>
+        <a href="excursions/nature/">
+          <button class="btn primary-btn-accent position-absolute position-absolute top-50 start-50 translate-middle">Naturausflüge</button>
         </a>
-        <img src="images/nature_excursions_image.jpg" class="rounded w-100">
+        <img src="images/nature_excursions_image_small.jpg" class="rounded w-100">
       </div>
       <div class="col-12 col-md-4 position-relative">
-        <a href="excursions.html">
-          <button class="btn primary-btn-accent position-absolute position-absolute top-50 start-50 translate-middle"
-            href="excursions.html">Land Excursions</button>
+        <a href="excursions/land/">
+          <button class="btn primary-btn-accent position-absolute position-absolute top-50 start-50 translate-middle">Landausflüge</button>
         </a>
         <img src="images/land_excursions_image.jpg" class="rounded w-100">
+      </div>
+    </div>
+  </section>
+
+  <!-- & MORE CARD (own section, below Our Excursions) -->
+  <section class="more-section">
+    <div class="container text-center">
+      <div class="row justify-content-center">
+        <!-- AND MORE -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <div class="icon-circle">
+                <img src="images/and_more_icon.webp" alt="Symbol" class="round">
+              </div>
+              <h3>&amp; Mehr</h3>
+              <p>Entdecken Sie die Insel à la carte.</p>
+              <!-- <a href="#and-more" class="btn primary-btn-accent mt-auto align-self-center">Mehr erfahren</a> -->
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
   <!-- & MORE SECTION -->
   <section class="four-content-sections" id="and-more">
     <div class="container text-center">
-      <h1>A la Carte <small class="fs-5"><em>(about 2 persons)</em></small></h1>
-      <h2 class="h4 text-start mt-4 mb-3">Discover</h2>
+      <h1>À la carte <small class="fs-5"><em>(privat)</em></small></h1>
+      <h2 class="h4 text-start mt-4 mb-3">Entdecken</h2>
       <div class="row g-4">
         <div class="col-12 col-md-6">
           <div class="card h-100 shadow-sm border-0 rounded-4">
             <div class="card-body p-4">
-              <h3 class="card-title mb-3">The Grand North</h3>
+              <h3 class="card-title mb-3">Der große Norden</h3>
               <ul class="list-group list-group-flush">
-              <li class="list-group-item">North West</li>
-              <li class="list-group-item">North</li>
-              <li class="list-group-item">North East</li>
-              <li class="list-group-item">North &amp; South</li>
+              <li class="list-group-item">Nordwesten</li>
+              <li class="list-group-item">Norden</li>
+              <li class="list-group-item">Nordosten</li>
+              <li class="list-group-item">Norden &amp; Süden</li>
               </ul>
-              <p class="small mt-3 mb-0"><strong>Shopping Tour:</strong> All in Package with Transport, driver, and guide</p>
             </div>
           </div>
         </div>
@@ -271,24 +278,30 @@
         <div class="col-12 col-md-6">
           <div class="card h-100 shadow-sm border-0 rounded-4">
             <div class="card-body p-4">
-              <h3 class="card-title mb-3">The Grand South</h3>
+              <h3 class="card-title mb-3">Der große Süden</h3>
               <ul class="list-group list-group-flush">
-              <li class="list-group-item">South East</li>
-              <li class="list-group-item">South</li>
-              <li class="list-group-item">South West</li>
-              <li class="list-group-item">East &amp; West</li>
+              <li class="list-group-item">Südosten</li>
+              <li class="list-group-item">Süden</li>
+              <li class="list-group-item">Südwesten</li>
+              <li class="list-group-item">Osten &amp; Westen</li>
               </ul>
-              <p class="small mt-3 mb-0"><strong>Shopping Tour:</strong> All in Package with Transport, driver, and guide</p>
             </div>
           </div>
+        </div>
+      </div>
+
+      <div class="card shadow-sm border-0 rounded-4 mt-4">
+        <div class="card-body p-4">
+          <h3 class="card-title mb-3">Shopping-Tour</h3>
+          <p class="small mb-0">Komplettpaket mit Transport, Fahrer und Guide</p>
         </div>
       </div>
 
       <!-- TODO: verify - description reuses the site's wording about the fleet -->
       <div class="card shadow-sm border-0 rounded-4 mt-4">
         <div class="card-body p-4">
-          <h3 class="card-title mb-3">Port/Airport transfer</h3>
-          <p class="small mb-0">Reliable and comfortable transport in our air-conditioned, smoke-free vehicles.</p>
+          <h3 class="card-title mb-3">Hafen-/Flughafentransfer</h3>
+          <p class="small mb-0">Zuverlässiger und komfortabler Transport in unseren klimatisierten, rauchfreien Fahrzeugen.</p>
         </div>
       </div>
     </div>
@@ -297,7 +310,7 @@
   <!-- OUR TEAM SECTION -->
   <section class="py-5" id="our-team">
     <div class="container text-center">
-      <h1 class="mb-4">Our Team</h1>
+      <h1 class="mb-4">Unser Team</h1>
       <div class="row g-4">
         <div class="col-12 col-md-4">
           <div class="icon-circle">
@@ -323,50 +336,49 @@
 
   <!-- FORM -->
   <section class="write-to-us">
-    <h1 class="text-center">Write to us</h1>
+    <h1 class="text-center">Schreiben Sie uns</h1>
     <div class="container text-center custom-form-box rounded shadow-sm">
-      <h2>Plan your dream trip</h2>
-      <p>Send us your request directly via WhatsApp and our team at Blaue Mauritius will be happy to help you plan your
-        perfect holiday.</p>
+      <h2>Planen Sie Ihre Traumreise</h2>
+      <p>Senden Sie uns Ihre Anfrage direkt über WhatsApp – unser Team von Blaue Mauritius hilft Ihnen gerne bei der Planung Ihres perfekten Urlaubs.</p>
       <form>
         <div class="row g-3">
 
           <div class="col-md-6">
-            <label for="full-name" class="form-label">Full name:</label>
-            <input type="text" class="form-control" id="full-name" placeholder="Your full name">
+            <label for="full-name" class="form-label">Vollständiger Name:</label>
+            <input type="text" class="form-control" id="full-name" placeholder="Ihr vollständiger Name">
           </div>
 
           <div class="col-md-6">
-            <label for="whatsapp-number" class="form-label">WhatsApp number:</label>
-            <input type="tel" class="form-control" id="whatsapp-number" placeholder="Enter your WhatsApp number">
+            <label for="whatsapp-number" class="form-label">WhatsApp-Nummer:</label>
+            <input type="tel" class="form-control" id="whatsapp-number" placeholder="Geben Sie Ihre WhatsApp-Nummer ein">
           </div>
 
           <div class="col-md-6">
-            <label for="email" class="form-label">Email:</label>
-            <input type="email" class="form-control" id="email" placeholder="someone@example.com">
+            <label for="email" class="form-label">E-Mail:</label>
+            <input type="email" class="form-control" id="email" placeholder="name@beispiel.de">
           </div>
 
           <div class="col-md-3">
-            <label for="arrival-date" class="form-label">Arrival date:</label>
+            <label for="arrival-date" class="form-label">Anreisedatum:</label>
             <input type="date" class="form-control" id="arrival-date">
           </div>
 
           <div class="col-md-3">
-            <label for="departure-date" class="form-label">Departure date:</label>
+            <label for="departure-date" class="form-label">Abreisedatum:</label>
             <input type="date" class="form-control" id="departure-date">
           </div>
 
           <div class="col-12">
             <label for="additional-travel-details" class="form-label">
-              Additional travel details (optional)
+              Weitere Angaben zur Reise (optional)
             </label>
             <textarea class="form-control" id="additional-travel-details" rows="4"
-              placeholder="Share your wishes, questions, or travel details with us..."></textarea>
+              placeholder="Teilen Sie uns Ihre Wünsche, Fragen oder Reisedetails mit ..."></textarea>
           </div>
 
           <div class="col-12 text-center">
             <button type="submit" class="btn primary-btn-accent px-5" style="background-color: #075E54;">
-              Send via WhatsApp
+              Per WhatsApp senden
             </button>
           </div>
 
@@ -385,13 +397,12 @@
           <!-- LOGO / ABOUT -->
           <div class="col-12 col-md-4 text-center text-md-start">
 
-            <img src="images/new_logo.jpeg" class="img-fluid mb-3" style="max-width: 140px;" alt="Blaue Mauritius logo">
+            <img src="images/blaue_mauritius_logo.webp" class="img-fluid mb-3" style="max-width: 140px;" alt="Logo von Blaue Mauritius">
 
             <h4>Blaue Mauritius</h4>
 
             <p class="mb-0">
-              Your German-speaking concierge service in Mauritius,
-              available 24 hours a day.
+              Ihr deutschsprachiger Concierge-Service auf Mauritius, 24 Stunden am Tag erreichbar.
             </p>
 
           </div>
@@ -400,7 +411,7 @@
           <!-- CONTACT INFORMATION -->
           <div class="col-12 col-md-5 text-center text-md-start">
 
-            <h4 class="mb-3">Contact Us</h4>
+            <h4 class="mb-3">Kontakt</h4>
 
             <p class="mb-2">
               <i class="bi bi-geo-alt-fill me-2"></i>
@@ -409,22 +420,22 @@
 
             <p class="mb-2">
               <i class="bi bi-telephone-fill me-2"></i>
-              +230 5761 0230
+              <a href="tel:+23057610230">+230 5761 0230</a>
             </p>
 
             <p class="mb-2">
               <i class="bi bi-whatsapp me-2"></i>
-              +230 5761 0230
+              <a href="https://wa.me/23057610230" target="_blank">+230 5761 0230</a>
             </p>
 
             <p class="mb-2">
               <i class="bi bi-telephone me-2"></i>
-              +230 5290 5500
+              <a href="tel:+23052905500">+230 5290 5500</a>
             </p>
 
             <p class="mb-0">
               <i class="bi bi-envelope-fill me-2"></i>
-              info@heavenly-holidays.com
+              <a href="mailto:blauemauritius1@gmail.com">blauemauritius1@gmail.com</a>
             </p>
 
           </div>
@@ -433,7 +444,7 @@
           <!-- SOCIAL MEDIA -->
           <div class="col-12 col-md-3 text-center text-md-start">
 
-            <h4 class="mb-3">Follow Us</h4>
+            <h4 class="mb-3">Folgen Sie uns</h4>
 
             <a href="https://www.facebook.com/profile.php?id=61578277557135" target="_blank" class="d-block mb-3">
               <i class="bi bi-facebook me-2"></i>
@@ -456,14 +467,13 @@
         <!-- COPYRIGHT -->
         <div class="text-center">
           <p class="mb-0">
-            &copy; 2026 Blaue Mauritius. All rights reserved.
+            © 2026 Blaue Mauritius. Alle Rechte vorbehalten.
           </p>
         </div>
 
       </div>
 
     </footer>
-  </section>
   </section>
   <!-- Bootstrap JavaScript Bundle -->
   <script src="js/bootstrap.bundle.min.js"></script>

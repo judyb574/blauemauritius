@@ -1,5 +1,6 @@
 
-document.querySelector('.write-to-us form').addEventListener('submit', function (e) {
+// Only some pages have the form, so do nothing on the others (?.)
+document.querySelector('.write-to-us form')?.addEventListener('submit', function (e) {
     e.preventDefault();
 
     // Replace with your business WhatsApp number, in international format, no + or spaces
@@ -13,18 +14,24 @@ document.querySelector('.write-to-us form').addEventListener('submit', function 
     const details = document.getElementById('additional-travel-details').value.trim();
 
     if (!fullName || !whatsappNumber || !email || !arrivalDate || !departureDate) {
-        alert('Please fill in all required fields.');
+        alert('Bitte füllen Sie alle Pflichtfelder aus.');
+        return;
+    }
+
+    // Dates are in YYYY-MM-DD format, so they can be compared as text
+    if (departureDate < arrivalDate) {
+        alert('Das Abreisedatum darf nicht vor dem Anreisedatum liegen.');
         return;
     }
 
     const message =
-        `Hello Blaue Mauritius, I'd like to plan my trip:\n\n` +
-        `Full name: ${fullName}\n` +
-        `WhatsApp number: ${whatsappNumber}\n` +
-        `Email: ${email}\n` +
-        `Arrival date: ${arrivalDate}\n` +
-        `Departure date: ${departureDate}\n` +
-        (details ? `Additional details: ${details}\n` : '');
+        `Hallo Blaue Mauritius, ich möchte gerne meine Reise planen:\n\n` +
+        `Vollständiger Name: ${fullName}\n` +
+        `WhatsApp-Nummer: ${whatsappNumber}\n` +
+        `E-Mail: ${email}\n` +
+        `Anreisedatum: ${arrivalDate}\n` +
+        `Abreisedatum: ${departureDate}\n` +
+        (details ? `Weitere Angaben: ${details}\n` : '');
 
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${businessNumber}?text=${encodedMessage}`;
