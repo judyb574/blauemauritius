@@ -591,3 +591,89 @@ a {
     position: relative;
     object-fit: contain;
 }
+
+/* phones: slideshow photos keep the shape of a normal photo, so the full width shows */
+.phone-whole-bg {
+    display: none;
+}
+
+@media (max-width: 767.98px) {
+    .carousel-img {
+        height: auto;
+        aspect-ratio: 3 / 2;
+    }
+
+    /* very wide, square or tall photos: shown whole, with a blurred copy behind */
+    .phone-whole {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .phone-whole-bg {
+        display: block;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: blur(20px) brightness(0.7);
+        transform: scale(1.1);
+    }
+
+    .phone-whole .carousel-img {
+        position: relative;
+        object-fit: contain;
+    }
+}
+
+/* smaller footer on all screens */
+.footer footer {
+    padding-top: 28px !important;
+    padding-bottom: 18px !important;
+}
+
+.footer .row {
+    --bs-gutter-y: 20px;
+}
+
+.footer-logo {
+    width: 160px;
+    margin-bottom: 8px !important;
+}
+
+.footer h4 {
+    font-size: 18px;
+    margin-bottom: 6px !important;
+}
+
+.footer p, .footer a {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.footer p.mb-2, .footer a.mb-3 {
+    margin-bottom: 6px !important;
+}
+
+.footer hr {
+    margin: 14px 0 !important;
+}
+
+/* phones: less scrolling. Team in one row, phone numbers and social links next to each other */
+@media (max-width: 767.98px) {
+    .team-row .icon-circle {
+        width: 96px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+        margin-bottom: 10px;
+    }
+
+    .footer p:has(a[href^="tel"]),
+    .footer p:has(a[href*="wa.me"]),
+    .footer a.d-block {
+        display: inline-block !important;
+        margin: 0 8px !important;
+        padding: 5px 0;
+    }
+}
