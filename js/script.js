@@ -45,3 +45,17 @@ if (heroVideo && (heroVideo.paused || heroVideo.readyState < 3)) {
     heroVideo.classList.add('is-loading');
     heroVideo.addEventListener('playing', () => heroVideo.classList.remove('is-loading'), { once: true });
 }
+
+// Slideshows: photos load only when needed, so get the ones next to the current photo ready
+document.querySelectorAll('.carousel').forEach(carousel => {
+    const slides = [...carousel.querySelectorAll('.carousel-item')];
+    const loadNeighbours = index => {
+        [index + 1, index - 1].forEach(i => {
+            slides[(i + slides.length) % slides.length].querySelectorAll('img').forEach(img => { img.loading = 'eager'; });
+        });
+    };
+    const start = () => loadNeighbours(Math.max(0, slides.findIndex(slide => slide.classList.contains('active'))));
+    if (!slides.length) return;
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
+    carousel.addEventListener('slide.bs.carousel', e => loadNeighbours(e.to));
+});
